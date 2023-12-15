@@ -40,7 +40,6 @@ public class SysLogController {
 	@ResponseBody
 	@PostMapping("/save")
 	public void save(@RequestBody SysLogEntity sysLogEntity){
-		System.out.println("qqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqq");
 		sysLogService.save(sysLogEntity);
 	}
 	

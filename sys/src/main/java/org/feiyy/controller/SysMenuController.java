@@ -44,7 +44,7 @@ public class SysMenuController extends AbstractController {
 	 * 所有菜单列表
 	 */
 	@GetMapping("/list")
-//	@RequiresPermissions("sys:menu:list")
+	@RequiresPermissions("sys:menu:list")
 	public List<SysMenuEntity> list(){
 		List<SysMenuEntity> menuList = sysMenuService.list();
 
@@ -71,7 +71,7 @@ public class SysMenuController extends AbstractController {
 	 * 选择菜单(添加、修改菜单)
 	 */
 	@GetMapping("/select")
-//	@RequiresPermissions("sys:menu:select")
+	@RequiresPermissions("sys:menu:select")
 	public R select(){
 		//查询列表数据
 		List<SysMenuEntity> menuList = sysMenuService.queryNotButtonList();
